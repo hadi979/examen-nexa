@@ -1,3 +1,3 @@
-# Examen simulé CST 4
+# Examens simulés de maths, 4e secondaire
 
-Page d'essai de l'École Nexa.
+Pages d'essai de l'École Nexa (CST et SN).
